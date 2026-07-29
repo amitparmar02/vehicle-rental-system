@@ -1,0 +1,10 @@
+Day 1 29/07/2026
+
+✅ Django project setup
+✅ MySQL configuration
+✅ Custom User model
+✅ Django REST Framework setup
+✅ JWT Authentication
+✅ User Registration API
+✅ User Login API
+✅ User Profile API

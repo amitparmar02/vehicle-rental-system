@@ -1,0 +1,47 @@
+.vr-loader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vr-loader-ring {
+  display: inline-block;
+  border-radius: 50%;
+  border: 3px solid rgba(30, 90, 255, 0.15);
+  border-top-color: var(--color-royal);
+  animation: vrSpin 0.8s linear infinite;
+}
+
+.vr-loader--sm .vr-loader-ring {
+  width: 18px;
+  height: 18px;
+  border-width: 2px;
+}
+
+.vr-loader--md .vr-loader-ring {
+  width: 30px;
+  height: 30px;
+}
+
+.vr-loader--lg .vr-loader-ring {
+  width: 52px;
+  height: 52px;
+  border-width: 4px;
+}
+
+@keyframes vrSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vr-loader-fullscreen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(248, 250, 255, 0.75);
+  backdrop-filter: blur(6px);
+  z-index: 2000;
+}
